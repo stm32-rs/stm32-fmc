@@ -26,6 +26,11 @@ mod is42s32800g;
 pub use is42s32800g::*;
 
 #[cfg(feature = "sdram")]
+mod is4245s16320f;
+#[cfg(feature = "sdram")]
+pub use is4245s16320f::*;
+
+#[cfg(feature = "sdram")]
 mod mt48lc4m32b2;
 #[cfg(feature = "sdram")]
 pub use mt48lc4m32b2::*;
